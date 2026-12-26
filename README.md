@@ -15,7 +15,7 @@ By day I work in business intelligence. On my own time I build open projects, pi
 
 ### Data Engineering
 
-Making the data trustworthy.
+Making the data trustworthy, from scattered sources to clean, organized storage.
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -33,7 +33,7 @@ Making the data trustworthy.
 
 ### Data Analytics
 
-Turning that data into decisions.
+Turning that data into decisions by finding what changed, why, and what to do next.
 
 ![Tableau](https://img.shields.io/badge/tableau-2b74bd?style=for-the-badge&logo=tableau&logoColor=ffdd54)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
@@ -46,7 +46,7 @@ Turning that data into decisions.
 
 ### Presentation
 
-Making those decisions easy to understand.
+Making those decisions easy to understand, so people can act on them without a walkthrough.
 
 ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
