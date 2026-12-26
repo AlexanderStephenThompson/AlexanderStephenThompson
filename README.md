@@ -12,12 +12,11 @@ By day I work in business intelligence. On my own time I build open projects lik
 
 ## How the work fits together
 
-I work across four layers, and each one builds on the last:
+I work across three layers, and each one builds on the last:
 
-1. **Information Architecture** gives things clear names and a place to live.
-2. **Data Engineering** makes the data trustworthy.
-3. **Data Analytics** turns that data into decisions.
-4. **Operations Automation** turns decisions into action that holds.
+1. **Data Engineering** makes the data trustworthy.
+2. **Data Analytics** turns that data into decisions.
+3. **Presentation** makes those decisions easy to understand.
 
 ## Tools for success
 <!-- https://github.com/Ileriayo/markdown-badges -->
