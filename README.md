@@ -11,7 +11,7 @@ I'm an information designer who works in data. I close the gap between figuring 
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/google%20gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white)
 
-**Data Engineering**<br>Making the data trustworthy, from scattered sources to clean, organized storage.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/data-engineering-dark.svg"><img src="assets/data-engineering-light.svg" alt="Data Engineering" height="24"></picture><br>Making the data trustworthy, from scattered sources to clean, organized storage.
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -27,7 +27,7 @@ I'm an information designer who works in data. I close the gap between figuring 
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-**Data Analytics**<br>Turning that data into decisions by finding what changed, why, and what to do next.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/data-analytics-dark.svg"><img src="assets/data-analytics-light.svg" alt="Data Analytics" height="24"></picture><br>Turning that data into decisions by finding what changed, why, and what to do next.
 
 ![Tableau](https://img.shields.io/badge/tableau-2b74bd?style=for-the-badge&logo=tableau&logoColor=ffdd54)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
@@ -38,7 +38,7 @@ I'm an information designer who works in data. I close the gap between figuring 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 
-**Presentation**<br>Making those decisions easy to understand, so people can act on them without a walkthrough.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/presentation-dark.svg"><img src="assets/presentation-light.svg" alt="Presentation" height="24"></picture><br>Making those decisions easy to understand, so people can act on them without a walkthrough.
 
 ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
