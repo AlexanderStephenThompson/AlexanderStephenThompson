@@ -1,8 +1,6 @@
 # Hi, I'm Alex
 
-I'm an information designer who works in data. I close the gap between figuring things out and actually doing them: I structure information so it's usable, translate insights so people understand them, and turn repeatable work into systems so less time goes to overhead.
-
-By day I work in business intelligence. On my own time I build open projects, pinned below.
+I'm an information designer who works in data. I close the gap between figuring things out and actually doing them: I structure information so it's usable, translate insights so people understand them, and turn repeatable work into systems so less time goes to overhead. By day I work in business intelligence. On my own time I build open projects, pinned below.
 
 ## Tools for success
 <!-- https://github.com/Ileriayo/markdown-badges -->
