@@ -1,15 +1,25 @@
-<h1> Hi, I'm Alex and I'm a Data Enthusiast! </h1>
+# Hi, I'm Alex
 
-![Badge](https://img.shields.io/badge/Current_Focus-Data_Engineering-orange)
-![Badge](https://img.shields.io/badge/Current_Project-User_Interface_Components-blue)
+I'm an information designer who works in data. I close the gap between figuring things out and actually doing them: I structure information so it's usable, translate insights so people understand them, and turn repeatable work into systems so less time goes to overhead.
 
-I work across four layers. Each one stacks: **Information Architecture** gives the words and structure. **Data Engineering** gives trustworthy data. **Data Analytics** turns it into decisions. **Operations Automation** turns decisions into action that holds.
+By day I work in business intelligence. On my own time I build open projects like these.
 
-My purpose is to empower individuals and businesses with the ability to make data-driven decisions. Whether it's helping someone overcome an everyday challenge or delivering insights to a team, I'm dedicated to guidance that leads to better outcomes.
+## What I'm building
 
-<hr>
+- **[Kelston Civic Labs](https://github.com/AlexanderStephenThompson/Kelston-Civic-Labs):** what would a town's records look like if they were designed well from the start? This one has 5,000 animal citizens who all follow the same data standards. [Visit the town](https://alexanderstephenthompson.github.io/Kelston-Civic-Labs/).
+- **[Food for Thought](https://github.com/AlexanderStephenThompson/Food-For-Thought):** give it a list of ingredients and it predicts the cuisine as a blend, such as "58% Thai, 24% Vietnamese", then shows which ingredients drove the answer. It learned from 39,774 recipes.
+- **[Smart Garden](https://github.com/AlexanderStephenThompson/smart-garden):** using soil and growing-condition readings to decide when to water. It's early: I'm planning the first moisture trial, and you can try the sample readings without any hardware.
 
-<h2>Tools for success</h2>
+## How the work fits together
+
+I work across four layers, and each one builds on the last:
+
+1. **Information Architecture** gives things clear names and a place to live.
+2. **Data Engineering** makes the data trustworthy.
+3. **Data Analytics** turns that data into decisions.
+4. **Operations Automation** turns decisions into action that holds.
+
+## Tools for success
 <!-- https://github.com/Ileriayo/markdown-badges -->
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
@@ -18,8 +28,7 @@ My purpose is to empower individuals and businesses with the ability to make dat
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/google%20gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white)
 
-
-<h4>Information Architecture</h4>
+### Information Architecture
 
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
@@ -30,9 +39,7 @@ My purpose is to empower individuals and businesses with the ability to make dat
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=white)
 
-
-
-<h4>Data Engineering</h4>
+### Data Engineering
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -46,8 +53,7 @@ My purpose is to empower individuals and businesses with the ability to make dat
 ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-
-<h4>Data Analytics</h4>
+### Data Analytics
 
 ![Tableau](https://img.shields.io/badge/tableau-2b74bd?style=for-the-badge&logo=tableau&logoColor=ffdd54)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
@@ -60,8 +66,7 @@ My purpose is to empower individuals and businesses with the ability to make dat
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-
-<h4>Operations Automation</h4>
+### Operations Automation
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-000000?style=for-the-badge&logo=claude&logoColor=D97757)
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
