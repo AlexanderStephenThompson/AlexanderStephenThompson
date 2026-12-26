@@ -2,21 +2,7 @@
 
 I'm an information designer who works in data. I close the gap between figuring things out and actually doing them: I structure information so it's usable, translate insights so people understand them, and turn repeatable work into systems so less time goes to overhead.
 
-By day I work in business intelligence. On my own time I build open projects like these.
-
-## What I'm building
-
-- **[Kelston Civic Labs](https://github.com/AlexanderStephenThompson/Kelston-Civic-Labs):** what would a town's records look like if they were designed well from the start? This one has 5,000 animal citizens who all follow the same data standards. [Visit the town](https://alexanderstephenthompson.github.io/Kelston-Civic-Labs/).
-- **[Food for Thought](https://github.com/AlexanderStephenThompson/Food-For-Thought):** give it a list of ingredients and it predicts the cuisine as a blend, such as "58% Thai, 24% Vietnamese", then shows which ingredients drove the answer. It learned from 39,774 recipes.
-- **[Smart Garden](https://github.com/AlexanderStephenThompson/smart-garden):** using soil and growing-condition readings to decide when to water. It's early: I'm planning the first moisture trial, and you can try the sample readings without any hardware.
-
-## How the work fits together
-
-I work across three layers, and each one builds on the last:
-
-1. **Data Engineering** makes the data trustworthy.
-2. **Data Analytics** turns that data into decisions.
-3. **Presentation** makes those decisions easy to understand.
+By day I work in business intelligence. On my own time I build open projects, pinned below.
 
 ## Tools for success
 <!-- https://github.com/Ileriayo/markdown-badges -->
@@ -28,6 +14,8 @@ I work across three layers, and each one builds on the last:
 ![Google Gemini](https://img.shields.io/badge/google%20gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white)
 
 ### Data Engineering
+
+Making the data trustworthy.
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -45,6 +33,8 @@ I work across three layers, and each one builds on the last:
 
 ### Data Analytics
 
+Turning that data into decisions.
+
 ![Tableau](https://img.shields.io/badge/tableau-2b74bd?style=for-the-badge&logo=tableau&logoColor=ffdd54)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -55,6 +45,8 @@ I work across three layers, and each one builds on the last:
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 
 ### Presentation
+
+Making those decisions easy to understand.
 
 ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
